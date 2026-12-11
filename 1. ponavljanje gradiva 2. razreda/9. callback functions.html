@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function runCallbackFunction(callbackFunction) {
+            callbackFunction()
+        }
+        runCallbackFunction(function () {
+            console.log(' Hi from callback function 1')
+        })
+        // modernija sintaksa pisanja callback funkcije, još se zovu arrow functions
+        runCallbackFunction(() => { console.log(' Hi from callback function 2') })
+
+        // callback funkcija može imate više linija koda
+        runCallbackFunction(() => {
+            const a = 10
+            const b = 20
+            const surfaceArea = a * b
+            console.log(`Rectangle surface area is ${surfaceArea}`)
+        })
+
+        // Zadatak 1. Napisati program koji svake sekunde ispisuje 'Zdravo' u konzolu
+        setInterval(() => {
+            const currentTime = new Date().toLocaleTimeString()
+            console.log(currentTime)
+        }, 1000)
+
+        setTimeout(() => {
+            console.log('hi from set timeout')
+        }, 5000)
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
