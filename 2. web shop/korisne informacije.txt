@@ -1,0 +1,27 @@
+server u fizičkom smislu - računalo na mreži koje je uključeno i ima ip adresu
+server je isto i aplikacija koja je pokrenuta na fizičkom serveru
+klijent - računalo na mreži koji pristupa serveru i isto ima ip adresu
+klijent je i aplikacija koja je instalirana na fizičkom klijentu koja šalje zahtjev serveru
+ip adresa - jedinstvena oznaka računala na mreži 
+paketići - podaci se preko interneta šalju u manjim cjelinama zvanim paketići
+server: hardware i software
+client: hardware i software
+www.24sata.hr - domena
+hr, com, ba, de, uk, info - glavne domene
+www.24sata.hr - može se isto zvati url
+url je adresa stranice na web site: https://academy.bricksbuilder.io/integrations/woocommerce/cart/ - primjer dužeg url-a
+web site je skup svih stranica na domeni
+web stranica je dio site-a kojem pristupamo na određenom url-u
+jedno računalo može biti i klijent i server
+instalacija node.js: server aplikacije
+cmd ili terminal - koristiti terminal za potrebe weh shop-a
+Koraci za instalaciju node.js servera
+- otići na https://nodejs.org/en/download ili upisati nodejs for windows
+- kliknuti na windows installer.msi
+- pokrenuti preuzetu datoteku i klikati next do kraja
+- express.js - koristit ćemo ovaj framework za izradu našeg stranice
+- express.js se instalira povrh node.js-a
+primjer ip adresa: 192.168.1.0
+broj portova na jednoj ip adresi: 65,536
+stranicu posjecujemo na adresi: naša ip adresa:broj portova
+primjer: http://192.168.42.85:3000/
